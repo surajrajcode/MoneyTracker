@@ -27,7 +27,7 @@ Download `MoneyTracker.exe` from the [Releases](https://github.com/RadioPluto/mo
 ### Option 2: Run from source
 
 ```bash
-git clone https://github.com/RadioPluto/money-tracker.git
+git clone "https://github.com/surajrajcode/MoneyTracker"
 cd money-tracker
 pip install textual
 python money_tracker.py
